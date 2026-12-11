@@ -1,0 +1,267 @@
+{
+  "total_tweets": 31962,
+  "positive_count": 29720,
+  "negative_count": 2242,
+  "accuracy": 93.7,
+  "f1_score": 0.6373,
+  "confusion_matrix": [
+    [
+      5636,
+      309
+    ],
+    [
+      94,
+      354
+    ]
+  ],
+  "top_positive_hashtags": [
+    {
+      "tag": "#love",
+      "count": 1531
+    },
+    {
+      "tag": "#positive",
+      "count": 874
+    },
+    {
+      "tag": "#healthy",
+      "count": 570
+    },
+    {
+      "tag": "#smile",
+      "count": 548
+    },
+    {
+      "tag": "#thankful",
+      "count": 491
+    },
+    {
+      "tag": "#fun",
+      "count": 434
+    },
+    {
+      "tag": "#life",
+      "count": 405
+    },
+    {
+      "tag": "#summer",
+      "count": 367
+    },
+    {
+      "tag": "#model",
+      "count": 364
+    },
+    {
+      "tag": "#affirmation",
+      "count": 363
+    },
+    {
+      "tag": "#cute",
+      "count": 354
+    },
+    {
+      "tag": "#i_am",
+      "count": 352
+    },
+    {
+      "tag": "#blog",
+      "count": 345
+    },
+    {
+      "tag": "#me",
+      "count": 333
+    },
+    {
+      "tag": "#fathersday",
+      "count": 332
+    }
+  ],
+  "top_negative_hashtags": [
+    {
+      "tag": "#trump",
+      "count": 133
+    },
+    {
+      "tag": "#politics",
+      "count": 94
+    },
+    {
+      "tag": "#allahsoil",
+      "count": 92
+    },
+    {
+      "tag": "#libtard",
+      "count": 76
+    },
+    {
+      "tag": "#liberal",
+      "count": 75
+    },
+    {
+      "tag": "#sjw",
+      "count": 74
+    },
+    {
+      "tag": "#retweet",
+      "count": 57
+    },
+    {
+      "tag": "#black",
+      "count": 44
+    },
+    {
+      "tag": "#miami\u00e2",
+      "count": 38
+    },
+    {
+      "tag": "#hate",
+      "count": 32
+    },
+    {
+      "tag": "#tampa",
+      "count": 32
+    },
+    {
+      "tag": "#blm",
+      "count": 28
+    },
+    {
+      "tag": "#hispanic",
+      "count": 28
+    },
+    {
+      "tag": "#brexit",
+      "count": 27
+    },
+    {
+      "tag": "#bigot",
+      "count": 27
+    }
+  ],
+  "top_positive_words": [
+    {
+      "word": "day",
+      "weight": 5.835239639506749
+    },
+    {
+      "word": "bihday",
+      "weight": 5.1374694790524424
+    },
+    {
+      "word": "life",
+      "weight": 5.0624562244120845
+    },
+    {
+      "word": "orlando",
+      "weight": 4.397071362217252
+    },
+    {
+      "word": "happy",
+      "weight": 4.126052674359782
+    },
+    {
+      "word": "love",
+      "weight": 3.9864340520163037
+    },
+    {
+      "word": "today",
+      "weight": 3.8463818739129096
+    },
+    {
+      "word": "healthy",
+      "weight": 3.812904219982121
+    },
+    {
+      "word": "smile",
+      "weight": 3.602079929348871
+    },
+    {
+      "word": "tomorrow",
+      "weight": 3.5331090934969116
+    },
+    {
+      "word": "weekend",
+      "weight": 3.4587188072209503
+    },
+    {
+      "word": "friends",
+      "weight": 3.446546826441694
+    },
+    {
+      "word": "friday",
+      "weight": 3.3707356280625014
+    },
+    {
+      "word": "week",
+      "weight": 3.3367850467977496
+    },
+    {
+      "word": "fun",
+      "weight": 3.2835422958669476
+    }
+  ],
+  "top_negative_words": [
+    {
+      "word": "allahsoil",
+      "weight": 9.077020772371023
+    },
+    {
+      "word": "white",
+      "weight": 7.5475842748977735
+    },
+    {
+      "word": "racism",
+      "weight": 6.653107236290824
+    },
+    {
+      "word": "racist",
+      "weight": 6.217809231019165
+    },
+    {
+      "word": "black",
+      "weight": 5.608589156087698
+    },
+    {
+      "word": "bigot",
+      "weight": 5.195117856805973
+    },
+    {
+      "word": "women",
+      "weight": 5.1401021983287825
+    },
+    {
+      "word": "trump",
+      "weight": 5.124141332115545
+    },
+    {
+      "word": "2017",
+      "weight": 5.070617994451471
+    },
+    {
+      "word": "equality",
+      "weight": 5.0012421758283585
+    },
+    {
+      "word": "blacklivesmatter",
+      "weight": 4.4882104668527045
+    },
+    {
+      "word": "latest",
+      "weight": 4.486482274354069
+    },
+    {
+      "word": "altright",
+      "weight": 4.451174093659395
+    },
+    {
+      "word": "jews",
+      "weight": 4.431519368400657
+    },
+    {
+      "word": "blm",
+      "weight": 4.424239232647336
+    }
+  ],
+  "avg_length_pos": 84.3,
+  "avg_length_neg": 90.2
+}
